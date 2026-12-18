@@ -9,7 +9,7 @@ const PROFILE = {
   tagline: "Student crafting thoughtful work, one lesson at a time.",
   photo: "cat.jpg",            // your profile picture
   about: [
-    ["Who I am",   " Iam Sayra  a Computer Science Student in Cavite State University Silang Campus."],
+    ["Who I am",   " Iam Sayra Chu a Computer Science Student in Cavite State University Silang Campus."],
     ["What I love","I Love Reading Wattpad and Watching Kdramas."],
     ["My goals",   "TO Finish My Degree and to help my family."]
   ]
