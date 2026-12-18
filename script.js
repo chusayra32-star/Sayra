@@ -5,13 +5,13 @@
    ========================================================== */
 
 const PROFILE = {
-  name: "Your Name",
+  name: "Sayra Chu",
   tagline: "Student crafting thoughtful work, one lesson at a time.",
-  photo: "images/me.jpg",            // your profile picture
+  photo: "cat.jpg",            
   about: [
-    ["Who I am",   "Write a short line about yourself, your course and your school."],
-    ["What I love","Share the subjects or hobbies that keep you curious."],
-    ["My goals",   "Tell visitors what you want to learn and achieve next."]
+    ["Who I am",   "Sayra Chu a computer science student at cvsu silang campus."],
+    ["What I love","Reading Wattpad Series and Watching Kdramas."],
+    ["My goals",   "To Finish My degree and to be succesful."]
   ]
 };
 
