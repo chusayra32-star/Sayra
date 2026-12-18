@@ -7,7 +7,7 @@
 const PROFILE = {
   name: "Sayra Chu",
   tagline: "Student crafting thoughtful work, one lesson at a time.",
-  photo: "images/me.jpg",            // your profile picture
+  photo: "cat.jpg",            
   about: [
     ["Who I am",   "Write a short line about yourself, your course and your school."],
     ["What I love","Share the subjects or hobbies that keep you curious."],
