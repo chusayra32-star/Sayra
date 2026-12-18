@@ -5,21 +5,21 @@
    ========================================================== */
 
 const PROFILE = {
-  name: "Sayra Chu",
+  name: "Your Name",
   tagline: "Student crafting thoughtful work, one lesson at a time.",
-  photo: "cat.jpg",            // your profile picture
+  photo: "images/me.jpg",            // your profile picture
   about: [
-    ["Who I am",   " Iam Sayra Chu a Computer Science Student in Cavite State University Silang Campus."],
-    ["What I love","I Love Reading Wattpad and Watching Kdramas."],
-    ["My goals",   "TO Finish My Degree and to help my family."]
+    ["Who I am",   "Write a short line about yourself, your course and your school."],
+    ["What I love","Share the subjects or hobbies that keep you curious."],
+    ["My goals",   "Tell visitors what you want to learn and achieve next."]
   ]
 };
 
 // cat must be one of: quiz, longquiz, activity, midterm, final, project
 const WORKS = [
-  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "DCIT 26", score: "18/20", note: "Reviewed factoring before the quiz.", img: "IMG_4615.jpg" },
+  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
   { cat: "longquiz", title: "Long Quiz 1",          subject: "Science",     date: "2026-09-02", score: "45/50", note: "",                                      img: "images/longquiz1.jpg" },
-  { cat: "activity", title: "Activity 1: ",   subject: "DCIT 26",           note: "Group work with my classmates.",                                            file: "activity 1.pdf" },
+  { cat: "activity", title: "Activity 3: Poster",   subject: "English",     date: "2026-09-10", score: "",      note: "Group work with my classmates.",        img: "images/activity3.jpg" },
   { cat: "midterm",  title: "Midterm Exam",         subject: "Mathematics", date: "2026-10-05", score: "92/100",note: "",                                      img: "images/midterm.jpg" },
   { cat: "final",    title: "Final Exam",           subject: "Mathematics", date: "2026-12-10", score: "95/100",note: "",                                      img: "images/final.jpg" },
   { cat: "project",  title: "Research Project",     subject: "Science",     date: "2026-11-20", score: "",      note: "Studied how plants grow in sunlight.",  img: "images/project1.jpg", link: "" }
