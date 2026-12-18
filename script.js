@@ -17,9 +17,9 @@ const PROFILE = {
 
 // cat must be one of: quiz, longquiz, activity, midterm, final, project
 const WORKS = [
-  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "DCIT 26",  score: "16/20", note: "Reviewed factoring before the quiz.", img: "IMG_4615.jpg" },
-  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
-  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
+  { cat: "quiz",     title: "Quiz 2: Algebra",      subject: "DCIT 26",  score: "16/20", note: "Reviewed factoring before the quiz.", img: "IMG_4615.jpg" },
+  { cat: "quiz",     title: "Quiz 3: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "15/20", note: "Reviewed factoring before the quiz.", img: "IMG_5870.HEIC" },
+  { cat: "quiz",     title: "Quiz 4: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "20/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
    { cat: "longquiz", title: "Long Quiz 1",          subject: "Science",     date: "2026-09-02", score: "45/50", note: "",                                      img: "images/longquiz1.jpg" },
   { cat: "activity", title: "Activity 3: Poster",   subject: "English",     date: "2026-09-10", score: "",      note: "Group work with my classmates.",        img: "images/activity3.jpg" },
   { cat: "midterm",  title: "Midterm Exam",         subject: "Mathematics", date: "2026-10-05", score: "92/100",note: "",                                      img: "images/midterm.jpg" },
