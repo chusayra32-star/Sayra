@@ -9,9 +9,9 @@ const PROFILE = {
   tagline: "Student crafting thoughtful work, one lesson at a time.",
   photo: "cat.jpg",            // your profile picture
   about: [
-    ["Who I am",   "Write a short line about yourself, your course and your school."],
-    ["What I love","Share the subjects or hobbies that keep you curious."],
-    ["My goals",   "Tell visitors what you want to learn and achieve next."]
+    ["Who I am",   " Iam Sayra  a Computer Science Student in Cavite State University Silang Campus."],
+    ["What I love","I Love Reading Wattpad and Watching Kdramas."],
+    ["My goals",   "TO Finish My Degree and to help my family."]
   ]
 };
 
