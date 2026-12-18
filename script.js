@@ -17,7 +17,7 @@ const PROFILE = {
 
 // cat must be one of: quiz, longquiz, activity, midterm, final, project
 const WORKS = [
-  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
+  { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "IMG_4615.jpg" },
   { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
   { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "18/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
    { cat: "longquiz", title: "Long Quiz 1",          subject: "Science",     date: "2026-09-02", score: "45/50", note: "",                                      img: "images/longquiz1.jpg" },
