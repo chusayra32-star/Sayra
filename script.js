@@ -19,7 +19,7 @@ const PROFILE = {
 const WORKS = [
   { cat: "quiz",     title: "Quiz 1: Algebra",      subject: "DCIT 26", score: "18/20", note: "Reviewed factoring before the quiz.", img: "IMG_4615.jpg" },
   { cat: "longquiz", title: "Long Quiz 1",          subject: "Science",     date: "2026-09-02", score: "45/50", note: "",                                      img: "images/longquiz1.jpg" },
-  { cat: "activity", title: "Activity 1: ",   subject: "DCIT 26",     date: ,      note: "Group work with my classmates.",        img: "images/activity3.jpg" },
+  { cat: "activity", title: "Activity 1: ",   subject: "DCIT 26",     date: ,      note: "Group work with my classmates.",        pdf: "activity 1.pdf" },
   { cat: "midterm",  title: "Midterm Exam",         subject: "Mathematics", date: "2026-10-05", score: "92/100",note: "",                                      img: "images/midterm.jpg" },
   { cat: "final",    title: "Final Exam",           subject: "Mathematics", date: "2026-12-10", score: "95/100",note: "",                                      img: "images/final.jpg" },
   { cat: "project",  title: "Research Project",     subject: "Science",     date: "2026-11-20", score: "",      note: "Studied how plants grow in sunlight.",  img: "images/project1.jpg", link: "" }
