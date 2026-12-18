@@ -5,7 +5,7 @@
    ========================================================== */
 
 const PROFILE = {
-  name: "Sayra Chu",
+  name: "Sayra Chuu",
   tagline: "Student crafting thoughtful work, one lesson at a time.",
   photo: "images/me.jpg",            // your profile picture
   about: [
