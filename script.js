@@ -20,7 +20,7 @@ const PROFILE = {
 // Optional: thumb (a preview picture for a PDF), link (project website)
 const WORKS = [
   // Quizzes (pictures)
-  { cat: "quiz",     title: "Quiz 1: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
+  { cat: "quiz",     title: "Quiz 1: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz1.jpg" },
    { cat: "quiz",     title: "Quiz 2: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
     { cat: "quiz",     title: "Quiz 3: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
     { cat: "quiz",     title: "Quiz 4: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
