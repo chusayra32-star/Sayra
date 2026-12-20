@@ -36,7 +36,8 @@ const WORKS = [
   { cat: "midterm",  title: "Midterm Exam",     score: "33/70", note: "",                                      file: "midterms.jpg" },
 
   // Finals (pictures)
-  { cat: "final",    title: "Final Exam",       score: "95/100", note: "",                                      file: "files/final.jpg" },
+  { cat: "final",    title: "Final Exam ",       score: "88/100", note: "",                                      file: "files/final.jpg" },
+    { cat: "final",    title: "Final Exam",       score: "97/100", note: "",                                      file: "files/final.jpg" },
 
   // Projects (pictures)
   { cat: "project",  title: "Research Project", score: "",       note: "Studied how plants grow in sunlight.",  file: "files/project1.jpg", link: "" }
