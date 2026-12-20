@@ -44,7 +44,7 @@ const WORKS = [
   // Projects (pictures)
 
      { cat: "project",  title: "Research Project 1", score: "", note: ".", file: "finalproject1.jpg" },
-  { cat: "project",  title: "Research Project 2", score: "", note: "",                                      file: "files/project2.jpg" }
+  { cat: "project",  title: "Research Project 2", score: "", note: "",                                      file: "finalexam1.1.jpg" }
 ];
 
 
