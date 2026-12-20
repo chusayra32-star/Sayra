@@ -26,7 +26,7 @@ const WORKS = [
     { cat: "quiz",     title: "Quiz 4: ",  score: "15/20",  note: "Reviewed factoring before the quiz.", file: "quiz4.jpg" },
     { cat: "quiz",     title: "Quiz 5: ",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quizz5.jpg" },
   // Long quizzes (pictures)
-  { cat: "longquiz", title: "Long Quiz 1",      score: "45/50",  note: "",                                      file: "longquiz1.jpg" },
+  { cat: "longquiz", title: "Long Quiz 1",      score: "39/45",  note: "",                                      file: "longquiz1.jpg" },
 
   // Activities (only these two are PDFs)
   { cat: "activity", title: "Activity 1",       score: "",       note: "",                                      file: "activity 1.pdf" },
