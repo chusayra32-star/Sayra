@@ -23,7 +23,7 @@ const WORKS = [
   { cat: "quiz",     title: "Quiz 1: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz1.jpg" },
    { cat: "quiz",     title: "Quiz 2: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz2.jpg" },
     { cat: "quiz",     title: "Quiz 3: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz3.jpg" },
-    { cat: "quiz",     title: "Quiz 4: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
+    { cat: "quiz",     title: "Quiz 4: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz4.jpg" },
     { cat: "quiz",     title: "Quiz 5: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "files/quiz1.jpg" },
   // Long quizzes (pictures)
   { cat: "longquiz", title: "Long Quiz 1",      score: "45/50",  note: "",                                      file: "files/longquiz1.jpg" },
