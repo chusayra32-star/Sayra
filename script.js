@@ -27,7 +27,7 @@ const WORKS = [
 
   // Activities (only these two are PDFs)
   { cat: "activity", title: "Activity 1",       score: "",       note: "",                                      file: "activity 1.pdf" },
-  { cat: "activity", title: "Activity 2",       score: "",       note: "",                                      file: "files/activity2.pdf" },
+  { cat: "activity", title: "Activity 2",       score: "",       note: "",                                      file: "MODULE 2 ACTIVITY CHU SAYRA BSCS3B.pdf" },
 
   // Midterms (pictures)
   { cat: "midterm",  title: "Midterm Exam",     score: "92/100", note: "",                                      file: "files/midterm.jpg" },
