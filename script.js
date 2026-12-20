@@ -20,7 +20,7 @@ const PROFILE = {
 // Optional: thumb (a preview picture for a PDF), link (project website)
 const WORKS = [
   // Quizzes (pictures)
-  { cat: "quiz",     title: "Quiz 1,  score: "18/20",  note: .", file: "quiz1.jpg" },
+  { cat: "quiz",     title: "quiz 1,  score: "18/20",  file: "quiz1.jpg" },
 
   // Long quizzes (pictures)
   { cat: "longquiz", title: "Long Quiz 1",      score: "45/50",  note: "",                                      file: "files/longquiz1.jpg" },
