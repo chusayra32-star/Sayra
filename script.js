@@ -33,7 +33,7 @@ const WORKS = [
   { cat: "activity", title: "Activity 2",       score: "",       note: "",                                      file: "MODULE 2 ACTIVITY CHU SAYRA BSCS3B.pdf" },
 
   // Midterms (pictures)
-  { cat: "midterm",  title: "Midterm Exam",     score: "92/100", note: "",                                      file: "files/midterm.jpg" },
+  { cat: "midterm",  title: "Midterm Exam",     score: "33/70", note: "",                                      file: "midterms.jpg" },
 
   // Finals (pictures)
   { cat: "final",    title: "Final Exam",       score: "95/100", note: "",                                      file: "files/final.jpg" },
