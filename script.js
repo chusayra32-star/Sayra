@@ -38,7 +38,7 @@ const WORKS = [
   // Finals (pictures)
   { cat: "final",    title: "Final Exam 1 ",       score: "88/100", note: "",                                      file: "finalexam1.jpg" },
     { cat: "final",    title: "Final Exam 1.1",       score: "88/100", note: "",                                      file: "finalexam1.1.jpg" },
-     { cat: "final",    title: "Final Exam 2 ",       score: "97/100", note: "",                                      file: "finalexam1.jpg" },
+     { cat: "final",    title: "Final Exam 2 ",       score: "97/100", note: "",                                      file: "finalexam2.jpg" },
     { cat: "final",    title: "Final Exam 2.1",       score: "97/100", note: "",                                      file: "finalexam1.1.jpg" },
 
   // Projects (pictures)
