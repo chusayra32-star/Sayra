@@ -21,7 +21,7 @@ const WORKS = [
   { cat: "quiz",     title: "Quiz 3: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "15/20", note: "Reviewed factoring before the quiz.", img: "IMG_5870.HEIC" },
   { cat: "quiz",     title: "Quiz 4: Algebra",      subject: "Mathematics", date: "2026-08-14", score: "20/20", note: "Reviewed factoring before the quiz.", img: "images/quiz1.jpg" },
    { cat: "longquiz", title: "Long Quiz 1",          subject: "Science",     date: "2026-09-02", score: "45/50", note: "",                                      img: "images/longquiz1.jpg" },
-  { cat: "activity", title: "Activity 1: P",   subject: "   DCIT 26",     date: "2026-09-10", score: "",      note: "Group work with my classmates.",        files: "activity1.pdf" },
+  { cat: "activity", title: "Activity 1: P",   subject: "   DCIT 26",     date: "2026-09-10", score: "",      note: "Group work with my classmates.",        files: "activity 1.pdf" },
   { cat: "midterm",  title: "Midterm Exam",         subject: "Mathematics", date: "2026-10-05", score: "92/100",note: "",                                      img: "images/midterm.jpg" },
   { cat: "final",    title: "Final Exam",           subject: "Mathematics", date: "2026-12-10", score: "95/100",note: "",                                      img: "images/final.jpg" },
   { cat: "project",  title: "Research Project",     subject: "Science",     date: "2026-11-20", score: "",      note: "Studied how plants grow in sunlight.",  img: "images/project1.jpg", link: "" }
