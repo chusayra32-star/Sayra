@@ -20,11 +20,11 @@ const PROFILE = {
 // Optional: thumb (a preview picture for a PDF), link (project website)
 const WORKS = [
   // Quizzes (pictures)
-  { cat: "quiz",     title: "Quiz 1: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz1.jpg" },
-   { cat: "quiz",     title: "Quiz 2: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz2.jpg" },
-    { cat: "quiz",     title: "Quiz 3: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz3.jpg" },
-    { cat: "quiz",     title: "Quiz 4: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quiz4.jpg" },
-    { cat: "quiz",     title: "Quiz 5: Algebra",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quizz5.jpg" },
+  { cat: "quiz",     title: "Quiz 1: ",  score: "11/20",  note: "Reviewed factoring before the quiz.", file: "quiz1.jpg" },
+   { cat: "quiz",     title: "Quiz 2: ",  score: "16/20",  note: "Reviewed factoring before the quiz.", file: "quiz2.jpg" },
+    { cat: "quiz",     title: "Quiz 3: ",  score: "20/20",  note: "Reviewed factoring before the quiz.", file: "quiz3.jpg" },
+    { cat: "quiz",     title: "Quiz 4: ",  score: "15/20",  note: "Reviewed factoring before the quiz.", file: "quiz4.jpg" },
+    { cat: "quiz",     title: "Quiz 5: ",  score: "18/20",  note: "Reviewed factoring before the quiz.", file: "quizz5.jpg" },
   // Long quizzes (pictures)
   { cat: "longquiz", title: "Long Quiz 1",      score: "45/50",  note: "",                                      file: "files/longquiz1.jpg" },
 
